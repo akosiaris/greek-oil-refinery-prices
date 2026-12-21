@@ -539691,5 +539691,203 @@
     "meanPrice": null,
     "vatPrice": null,
     "unit": "Κυβικό Μέτρο"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΑΣΦΑΛΤΟΣ",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "ΒΕΘ 50/70",
+    "elpePrice": null,
+    "motoroilPrice": null,
+    "meanPrice": null,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΑΣΦΑΛΤΟΣ",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "ΒΕΑ 35/40",
+    "elpePrice": 547.38,
+    "motoroilPrice": null,
+    "meanPrice": 547.38,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΑΣΦΑΛΤΟΣ",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "ΒΕΑ 30/45",
+    "elpePrice": null,
+    "motoroilPrice": 548.17,
+    "meanPrice": 548.17,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΑΣΦΑΛΤΟΣ",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "ΒΕΑ 50/70 & 70/100",
+    "elpePrice": 529.56,
+    "motoroilPrice": 530.34,
+    "meanPrice": 529.95,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΚΗΡΟΖΙΝΗ – KERO",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "KERO SPECIAL",
+    "elpePrice": 948.08,
+    "motoroilPrice": null,
+    "meanPrice": 948.08,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΚΗΡΟΖΙΝΗ – KERO",
+    "notes": "τιμές σε €/μ.τ., προ φόρων – τελών και ΦΠΑ",
+    "fuel": "KERO",
+    "elpePrice": 942.46,
+    "motoroilPrice": null,
+    "meanPrice": 942.46,
+    "vatPrice": null,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΜΑΖΟΥΤ-FUEL OIL",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "Fuel Oil No 380 1%S",
+    "elpePrice": 593.236,
+    "motoroilPrice": null,
+    "meanPrice": 593.236,
+    "vatPrice": 735.613,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "ΜΑΖΟΥΤ-FUEL OIL",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "Fuel Oil No 180 1%S",
+    "elpePrice": 632.971,
+    "motoroilPrice": 631.77,
+    "meanPrice": 632.37,
+    "vatPrice": 784.139,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Υγραέρια – LPG",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "ΒΟΥΤΑΝΙΟ ΒΙΟΜΗΧΑΝΙΑΣ",
+    "elpePrice": 1447.987,
+    "motoroilPrice": null,
+    "meanPrice": 1447.987,
+    "vatPrice": 1795.504,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Υγραέρια – LPG",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "ΠΡΟΠΑΝΙΟ ΒΙΟΜΗΧΑΝΙΑΣ",
+    "elpePrice": 1081.226,
+    "motoroilPrice": 1092.179,
+    "meanPrice": 1086.703,
+    "vatPrice": 1347.512,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Υγραέρια – LPG",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "LPG ΒΙΟΜΗΧΑΝΙΑΣ",
+    "elpePrice": 1374.661,
+    "motoroilPrice": 1375.098,
+    "meanPrice": 1374.88,
+    "vatPrice": 1704.851,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Υγραέρια – LPG",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "LPG ΘΕΡΜΑΝΣΗΣ",
+    "elpePrice": 1314.361,
+    "motoroilPrice": 1314.798,
+    "meanPrice": 1314.58,
+    "vatPrice": 1630.079,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Υγραέρια – LPG",
+    "notes": "τιμές σε €/μ.τ., συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "LPG AUTO",
+    "elpePrice": 1649.528,
+    "motoroilPrice": 1650.992,
+    "meanPrice": 1650.26,
+    "vatPrice": 2046.322,
+    "unit": "Μετρικός Τόνος"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Πετρέλαια",
+    "notes": "τιμές σε €/m3, συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "HEATING GASOIL (ΧΠ)",
+    "elpePrice": 823.02,
+    "motoroilPrice": 810.958,
+    "meanPrice": 816.989,
+    "vatPrice": 1013.066,
+    "unit": "Κυβικό Μέτρο"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Πετρέλαια",
+    "notes": "τιμές σε €/m3, συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "DIΕSEL AUTO BIO",
+    "elpePrice": 1215.943,
+    "motoroilPrice": 1210.409,
+    "meanPrice": 1213.176,
+    "vatPrice": 1504.338,
+    "unit": "Κυβικό Μέτρο"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Βενζίνες",
+    "notes": "τιμές σε €/m3, συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "UNLEADED 100 BIO",
+    "elpePrice": 1515.753,
+    "motoroilPrice": 1515.59,
+    "meanPrice": 1515.671,
+    "vatPrice": 1879.432,
+    "unit": "Κυβικό Μέτρο"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Βενζίνες",
+    "notes": "τιμές σε €/m3, συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "UNLEADED 95 BIO",
+    "elpePrice": 1358.881,
+    "motoroilPrice": 1357.814,
+    "meanPrice": 1358.348,
+    "vatPrice": 1684.352,
+    "unit": "Κυβικό Μέτρο"
+  },
+  {
+    "date": "2026-12-19T00:00:00.000Z",
+    "category": "Βενζίνες",
+    "notes": "τιμές σε €/m3, συμπεριλ. φόρων – τελών, προ ΦΠΑ",
+    "fuel": "UNLEADED LRP BIO",
+    "elpePrice": null,
+    "motoroilPrice": null,
+    "meanPrice": null,
+    "vatPrice": null,
+    "unit": "Κυβικό Μέτρο"
   }
 ]
